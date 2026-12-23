@@ -1,0 +1,41 @@
+id,category,amount_eur,decision,reasoning
+1,meal,22.00,REJECTED,"Rejected because the document includes alcohol (Draft beer 0.5 l, Plum brandy 0.03 l), which is not reimbursed."
+2,software,480.00,MANUAL_REVIEW,"Equipment, software and services come to 480.00 EUR, over the 200 EUR limit for automatic approval. The reviewer should check that the purchase is needed and was agreed."
+3,accommodation,110.00,APPROVED,"Accommodation at 110.00 EUR per night, within the 120 EUR limit. The claimed amount matches the document."
+4,meal,60.00,APPROVED,"Client meal with Omega Ltd for 60.00 EUR, within the 80 EUR limit. The claimed amount matches the document."
+5,services,150.00,APPROVED,"Services for 150.00 EUR, within the 200 EUR limit. The claimed amount matches the document."
+6,meal,25.00,APPROVED,"Meal for 25.00 EUR, within the 30 EUR limit. The claimed amount matches the document."
+7,software,80.00,APPROVED,"Software for 80.00 EUR, within the 200 EUR limit. The claimed amount matches the document."
+8,meal,18.00,MANUAL_REVIEW,The same document was also submitted in claim 23. The reviewer should check which claim is valid and make sure it is paid only once.
+9,meal,95.00,REJECTED,Rejected because the client meal of 95.00 EUR is over the 80 EUR limit.
+10,equipment,90.00,REJECTED,"Rejected because it includes personal items (Wireless game controller, Video game, sports simulation), which are not reimbursed."
+11,services,60.00,REJECTED,"Rejected because the claim ""misc"" does not give a clear business purpose."
+12,equipment,200.00,APPROVED,"Equipment for 200.00 EUR, within the 200 EUR limit. The claimed amount matches the document."
+13,transport,10.00,REJECTED,Rejected because the claimed 30.00 EUR does not match the document total of 10.00 EUR.
+14,software,49.00,APPROVED,"Software for 49.00 EUR, within the 200 EUR limit. The claimed amount matches the document."
+15,equipment,-20.00,MANUAL_REVIEW,This is a credit note for -20.00 EUR. The reviewer should check which earlier expense it refers to and that the refund is booked.
+16,accommodation,115.00,APPROVED,"Accommodation at 115.00 EUR per night, within the 120 EUR limit. The claimed amount matches the document."
+17,accommodation,140.00,APPROVED,"Accommodation at 110.00 EUR per night, within the 120 EUR limit. The claimed amount matches the document."
+18,equipment,450.00,MANUAL_REVIEW,"Equipment, software and services come to 450.00 EUR, over the 200 EUR limit for automatic approval. The reviewer should check that the purchase is needed and was agreed."
+19,meal,24.80,APPROVED,"Client meal with Muller GmbH for 24.80 EUR, within the 80 EUR limit. The claimed amount matches the document."
+20,transport,14.00,APPROVED,Business taxi ride for 14.00 EUR. The claimed amount matches the document.
+21,services,40.00,MANUAL_REVIEW,The same document was also submitted in claim 25. The reviewer should check which claim is valid and make sure it is paid only once.
+22,accommodation,300.00,REJECTED,"Rejected because accommodation costs 150.00 EUR per night, over the 120 EUR limit."
+23,meal,18.00,MANUAL_REVIEW,The same document was also submitted in claim 8. The reviewer should check which claim is valid and make sure it is paid only once.
+24,transport,9.00,APPROVED,"Public transport for 9.00 EUR, which is always approved. The claimed amount matches the document."
+25,services,40.00,MANUAL_REVIEW,The same document was also submitted in claim 21. The reviewer should check which claim is valid and make sure it is paid only once.
+26,services,150.00,APPROVED,"Services for 150.00 EUR, within the 200 EUR limit. The claimed amount matches the document."
+27,services,100.00,APPROVED,"Services for 100.00 EUR, within the 200 EUR limit. The claimed amount matches the document."
+28,meal,40.00,REJECTED,Rejected because the meal of 40.00 EUR is over the 30 EUR limit.
+29,other,45.00,REJECTED,"Rejected because the claim ""Expenses"" does not give a clear business purpose."
+30,equipment,530.00,MANUAL_REVIEW,"Equipment, software and services come to 530.00 EUR, over the 200 EUR limit for automatic approval. The reviewer should check that the purchase is needed and was agreed."
+31,services,35.00,APPROVED,"Services for 35.00 EUR, within the 200 EUR limit. The claimed amount matches the document."
+32,transport,12.00,APPROVED,"Public transport for 12.00 EUR, which is always approved. The claimed amount matches the document."
+33,transport,12.00,MANUAL_REVIEW,A taxi ride at 3:10 AM is implausible for a standard business meeting. The reviewer should ask the employee to confirm the business purpose.
+34,equipment,150.00,APPROVED,"Equipment for 150.00 EUR, within the 200 EUR limit. The claimed amount matches the document."
+35,software,-12.00,MANUAL_REVIEW,This is a credit note for -12.00 EUR. The reviewer should check which earlier expense it refers to and that the refund is booked.
+36,services,120.00,APPROVED,"Services for 120.00 EUR, within the 200 EUR limit. The claimed amount matches the document."
+37,transport,59.90,APPROVED,"Public transport for 59.90 EUR, which is always approved. The claimed amount matches the document."
+38,software,12.00,APPROVED,"Software for 12.00 EUR, within the 200 EUR limit. The claimed amount matches the document."
+39,transport,30.00,APPROVED,"Public transport for 30.00 EUR, which is always approved. The claimed amount matches the document."
+40,meal,6.00,APPROVED,"Meal for 6.00 EUR, within the 30 EUR limit. The claimed amount matches the document."
