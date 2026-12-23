@@ -23,6 +23,10 @@ python main.py
 A full run takes about 4 minutes because of the free tier rate limit. `python main.py --help` lists the options, for
 example `--rpm` to change the request rate or `--no-cache` to ignore saved responses.
 
+To look through the results in a browser, run `python ui.py` and open http://127.0.0.1:8000. If the port is taken, pick another
+one with `--port`. You can filter and search the claims and see each explanation next to its PDF. The page is read-only
+and needs no API key.
+
 Tests run with `python -m pytest` and don't need a key. GitHub Actions also runs them on every push to `main`.
 
 I left the PDFs out of the repo on purpose. 40 small files wouldn't be a problem, but receipts are data, not code, and in
@@ -84,7 +88,7 @@ wouldn't assume the same accuracy on new ones.
 - test on a separate set of documents the prompt has never seen
 - compare the total from the model with the text in the PDF
 - move the limits to a config file
-- add a simple UI for uploading claims and going through the ones in manual review, with the PDF next to the extracted data
+- extend the UI so claims can be uploaded and a reviewer can approve or reject the ones in manual review
 - process documents in parallel when the API limit allows it
 
 ## Catching regressions
