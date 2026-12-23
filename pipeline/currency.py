@@ -6,6 +6,7 @@ import httpx2
 
 from .models import Extraction
 
+ECB_RATES_URL = "https://api.frankfurter.dev/v1"
 CENT = Decimal("0.01")
 # ECB does not publish a reference rate for RSD.
 RSD_PER_EUR = Decimal("117.2")
@@ -31,7 +32,7 @@ def ecb_rate(currency: str, date: Optional[str]) -> Decimal:
     last_error: Optional[Exception] = None
     for _ in range(3):
         try:
-            response = httpx2.get(f"https://api.frankfurter.dev/v1/{date or 'latest'}",
+            response = httpx2.get(f"{ECB_RATES_URL}/{date or 'latest'}",
                                  params={"base": currency, "symbols": "EUR"},
                                  timeout=15, follow_redirects=True)
             response.raise_for_status()
