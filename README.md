@@ -34,6 +34,10 @@ I use Gemini (`gemini-flash-lite-latest`). It reads PDFs directly, so I don't ne
 JSON in a fixed schema, and the free tier is enough for one request per document. For production I would pin an exact
 version, because `latest` can change at any time.
 
+The defaults are set for the cheapest option, a Flash-Lite model on the free tier. Almost all of the 4 minutes is spent
+waiting for the API: at 12 requests per minute, 40 documents need at least 3 minutes and 15 seconds. With a higher limit
+the same run could be much faster, by raising `--rpm` and sending several documents at the same time.
+
 ## How it works
 
 The model only reads the documents. The decision is made in normal Python code (`pipeline/policy.py`), because I don't
@@ -80,7 +84,8 @@ wouldn't assume the same accuracy on new ones.
 - test on a separate set of documents the prompt has never seen
 - compare the total from the model with the text in the PDF
 - move the limits to a config file
-- add a simple review page with the PDF next to the extracted data
+- add a simple UI for uploading claims and going through the ones in manual review, with the PDF next to the extracted data
+- process documents in parallel when the API limit allows it
 
 ## Catching regressions
 
