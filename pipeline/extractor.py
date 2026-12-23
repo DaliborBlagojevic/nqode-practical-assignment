@@ -108,6 +108,7 @@ class GeminiExtractor:
         self.model, self.policy, self.cache_dir = model, policy, cache_dir
         self.max_attempts, self.sleep, self.log = max_attempts, sleep, log
         self.limiter = RateLimiter(rpm, sleep=sleep)
+        self.schema = json.dumps(Extraction.model_json_schema(), sort_keys=True).encode()
 
     def extract(self, claim: Claim) -> Extraction:
         pdf = claim.path.read_bytes()
@@ -129,8 +130,7 @@ class GeminiExtractor:
         if self.cache_dir is None:
             return None
         digest = hashlib.sha256()
-        schema = json.dumps(Extraction.model_json_schema(), sort_keys=True)
-        for part in (pdf, prompt.encode(), self.model.encode(), schema.encode()):
+        for part in (pdf, prompt.encode(), self.model.encode(), self.schema):
             digest.update(hashlib.sha256(part).digest())
         return self.cache_dir / f"{digest.hexdigest()}.json"
 
